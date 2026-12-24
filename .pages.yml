@@ -1,0 +1,169 @@
+# Pages CMS configuration for the Wadaiko Newark website.
+# Leaders edit words and photos here. Design, colors, and layout are not
+# exposed, so they cannot be changed by accident.
+media:
+  input: assets/uploads
+  output: /assets/uploads
+content:
+  - name: site
+    label: Website words and photos
+    type: file
+    path: content/site.json
+    fields:
+      - name: announcement
+        label: Announcement (leave blank for none)
+        description: Shows in a yellow bar at the top of every page. Use for cancellations or special events, then clear it when done.
+        type: text
+      - name: hero_text
+        label: Home page opening words
+        type: text
+        required: true
+      - name: hero_note
+        label: Home page note under the buttons
+        type: string
+        required: true
+      - name: hero_photo
+        label: Home page main photo
+        type: image
+        required: true
+      - name: hero_photo_alt
+        label: Home page main photo description (for screen readers)
+        type: string
+        required: true
+      - name: hero_caption
+        label: Home page main photo caption
+        type: string
+      - name: intro_heading
+        label: Home page second heading
+        type: string
+        required: true
+      - name: intro_text_1
+        label: Home page about our classes, first paragraph
+        type: text
+        required: true
+      - name: intro_text_2
+        label: Home page special education class paragraph
+        type: text
+        required: true
+      - name: adult_text
+        label: Adult classes description
+        type: text
+        required: true
+      - name: adult_days
+        label: Adult class days
+        type: string
+        required: true
+      - name: adult_time
+        label: Adult class time
+        type: string
+        required: true
+      - name: session_label
+        label: Session length label
+        type: string
+        required: true
+      - name: class_price
+        label: Class price
+        description: Include the dollar sign, for example $154
+        type: string
+        required: true
+      - name: youth_text
+        label: Youth classes description
+        type: text
+        required: true
+      - name: youth_beginners_time
+        label: Saturday Beginners time
+        type: string
+        required: true
+      - name: youth_basics_time
+        label: Saturday Basics 1 and 2 time
+        type: string
+        required: true
+      - name: youth_photo
+        label: Youth classes photo
+        type: image
+        required: true
+      - name: youth_photo_alt
+        label: Youth classes photo description (for screen readers)
+        type: string
+        required: true
+      - name: performance_band_text
+        label: Home page performances paragraph
+        type: text
+        required: true
+      - name: performance_photo
+        label: Home page performances photo
+        type: image
+        required: true
+      - name: performance_photo_alt
+        label: Home page performances photo description (for screen readers)
+        type: string
+        required: true
+      - name: contact_intro
+        label: Get in touch opening words
+        type: text
+        required: true
+      - name: contact_name
+        label: Contact names
+        type: string
+        required: true
+      - name: contact_phone
+        label: Contact phone
+        type: string
+        required: true
+      - name: contact_address_line1
+        label: Address, first line
+        type: string
+        required: true
+      - name: contact_address_line2
+        label: Address, second line
+        type: string
+        required: true
+      - name: class_times_summary
+        label: Class times summary in the contact box
+        description: One line for adults, then press Enter and one line for youth.
+        type: text
+        required: true
+      - name: about_lede
+        label: About page opening words
+        type: text
+        required: true
+      - name: about_text_1
+        label: About page, first paragraph
+        type: text
+        required: true
+      - name: about_text_2
+        label: About page, classes paragraph
+        type: text
+        required: true
+      - name: about_text_3
+        label: About page, special education paragraph
+        type: text
+        required: true
+      - name: about_photo
+        label: About page group photo
+        type: image
+        required: true
+      - name: about_photo_alt
+        label: About page group photo description (for screen readers)
+        type: string
+        required: true
+      - name: history_text
+        label: About page, since 2002 paragraph
+        type: text
+        required: true
+      - name: performance_lede
+        label: Performance page opening words
+        type: text
+        required: true
+      - name: performance_gratitude
+        label: Performance page, community thanks paragraph
+        type: text
+        required: true
+      - name: taiko_lede
+        label: Taiko page opening words
+        type: text
+        required: true
+      - name: out_lede
+        label: Out and about page opening words
+        type: text
+        required: true

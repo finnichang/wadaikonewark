@@ -2,12 +2,773 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Wadaiko Newark</title>
-<meta http-equiv="refresh" content="0; url=https://newarkadult.asapconnected.com/#CourseID=144036">
-<link rel="canonical" href="https://newarkadult.asapconnected.com/#CourseID=144036">
-<script>location.replace("https://newarkadult.asapconnected.com/#CourseID=144036");</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<link rel="icon" href="data:,">
+<title>Wadaiko Newark: Japanese Taiko Drumming in Newark, California</title>
+<meta name="description" content="Wadaiko Newark is part of the Adult School in the Newark Unified School District. Taiko classes for ages 8 to 80+ and community performances in the Tri-City area since 2002. First class free.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800;900&family=Noto+Serif+JP:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --plum:#2b1233; --plum2:#3a1a45; --plum3:#1e0b26;
+  --cream:#f8f0dd; --cream2:#fffaf0; --ink:#2b1233;
+  --mustard:#f0ad1d; --mustard2:#ffc53d; --green:#3f7d4e;
+  --muted:#6d5a72; --line:#e4d5b8;
+  --radius:22px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:#2b1233}
+body{margin:0;font-family:"Archivo",system-ui,-apple-system,sans-serif;background:#2b1233;color:var(--cream);
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+main{background:#2b1233}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;min-height:44px;cursor:pointer}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+.eyebrow{letter-spacing:.22em;text-transform:uppercase;font-weight:800;font-size:.78rem;margin:0 0 14px}
+.eyebrow .dot{color:var(--mustard)}
+h1,h2,h3{line-height:.98;margin:0;font-weight:900;letter-spacing:-.015em}
+h1{font-size:clamp(2.7rem,7.2vw,5.4rem)}
+h2{font-size:clamp(2.1rem,5vw,3.6rem)}
+p{line-height:1.65}
+.lede{font-size:clamp(1.05rem,2vw,1.25rem);max-width:36rem}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:14px 26px;border-radius:999px;
+  background:var(--mustard);color:var(--plum3);font-weight:800;text-decoration:none;border:2px solid var(--mustard)}
+.btn:hover{background:var(--mustard2)}
+.btn.ghost{background:transparent;color:var(--cream);border-color:rgba(248,240,221,.55)}
+.btn.ghost:hover{border-color:var(--cream)}
+.btn.dark{background:var(--plum);color:var(--cream);border-color:var(--plum)}
+.textlink{display:inline-flex;align-items:center;min-height:44px;font-weight:800;text-decoration:none;border-bottom:3px solid var(--mustard);padding-bottom:2px}
+section{padding:clamp(56px,9vw,104px) 0}
+section[id]{scroll-margin-top:84px}
+/* Every dark section paints its own plum background rather than relying on
+   the body background, which some host shells override with white. */
+main section:not(.cream){background:#2b1233;color:var(--cream)}
+.cream{background:var(--cream);color:var(--ink)}
+.cream .lede,.cream p{color:#46324e}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:#2b1233;color:var(--cream);border-bottom:1px solid rgba(248,240,221,.14)}
+.header-in{display:flex;align-items:center;gap:18px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;flex-shrink:0;min-height:44px}
+.logo-mark{width:52px;height:52px;border-radius:50%;background:var(--plum3);border:2px solid var(--mustard);
+  display:grid;place-items:center;font-family:"Noto Serif JP",serif;font-weight:900;font-size:1.55rem;color:var(--mustard2)}
+.logo-text{line-height:1.05;font-weight:900;letter-spacing:.14em;font-size:.95rem}
+.logo-text span{display:block;color:var(--mustard2)}
+nav.main{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end}
+nav.main a{text-decoration:none;font-weight:700;font-size:.95rem;padding:12px 13px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+nav.main a:hover{background:rgba(248,240,221,.1)}
+nav.main a.active{background:var(--mustard);color:var(--plum3)}
+.menu-btn{display:none;margin-left:auto;background:transparent;color:var(--cream);border:2px solid rgba(248,240,221,.4);
+  border-radius:999px;padding:10px 18px;font-weight:800}
+@media(min-width:901px){
+  header{position:sticky;top:0;z-index:50}
+  section[id]{scroll-margin-top:96px}
+}
+@media(max-width:900px){
+  .menu-btn{display:block}
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--plum3);flex-direction:column;
+    padding:14px 20px 22px;gap:2px;border-bottom:3px solid var(--mustard)}
+  nav.main.open{display:flex}
+  nav.main a{padding:14px 16px;font-size:1.05rem}
+}
+
+/* pages */
+.page{display:none}
+.page.active{display:block}
+
+/* hero */
+.hero{padding:clamp(44px,7vw,84px) 0 clamp(48px,7vw,80px);overflow:hidden;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,64px);align-items:center}
+.hero h1 .gold{color:var(--mustard2)}
+.hero .lede{color:#e9dcf0}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center;margin:30px 0 18px}
+.hero-note{font-weight:700;color:#cdb8d6;margin:0}
+.hero-meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:44px;letter-spacing:.2em;font-size:.72rem;font-weight:800;color:#b99fc4;text-transform:uppercase}
+.hero-photo{position:relative}
+.hero-photo img{width:100%;height:clamp(340px,52vw,560px);object-fit:cover;object-position:50% 35%;border-radius:28px}
+.hero-photo figcaption{position:absolute;left:16px;bottom:16px;background:rgba(30,11,38,.88);color:var(--cream);
+  padding:10px 16px;border-radius:999px;font-size:.85rem;font-weight:700}
+.hero-kanji{position:absolute;right:-10px;top:-34px;font-family:"Noto Serif JP",serif;font-weight:900;
+  font-size:clamp(6rem,14vw,11rem);color:rgba(240,173,29,.13);line-height:1;pointer-events:none}
+@media(max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-photo img{height:340px}}
+
+/* yellow band */
+.band{background:var(--mustard);color:var(--plum3);padding:20px 0}
+.band-in{display:flex;justify-content:center;gap:clamp(14px,4vw,44px);flex-wrap:wrap;font-weight:900;
+  letter-spacing:.18em;text-transform:uppercase;font-size:clamp(.85rem,2.4vw,1.15rem);text-align:center}
+.band .ast{color:var(--green)}
+
+/* intro */
+.intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);align-items:start}
+.banner-img{width:100%;border-radius:16px;margin-top:26px;border:3px solid var(--plum)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px}
+.stat{background:var(--cream2);border:1px solid var(--line);border-radius:18px;padding:20px 16px}
+.stat b{display:block;font-size:1.7rem;font-weight:900}
+.stat span{font-size:.88rem;color:var(--muted);font-weight:600;line-height:1.4;display:block;margin-top:4px}
+@media(max-width:860px){.intro-grid{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr 1fr}}
+@media(max-width:520px){.stats{grid-template-columns:1fr}}
+
+/* classes */
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:40px}
+.card{border-radius:var(--radius);overflow:hidden;background:var(--cream2);color:var(--ink);border:1px solid var(--line);
+  display:flex;flex-direction:column}
+.card.dark{background:var(--plum2);color:var(--cream);border-color:var(--plum2)}
+.card img{width:100%;height:250px;object-fit:cover}
+.card-body{padding:30px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card h3{font-size:clamp(1.7rem,3.4vw,2.3rem)}
+.card .eyebrow{color:#9a6a00}
+.card.dark .eyebrow{color:var(--mustard2)}
+.card ul{list-style:none;padding:0;margin:16px 0 8px;display:grid;gap:12px}
+.card li{display:flex;justify-content:space-between;gap:16px;border-top:1px solid var(--line);padding-top:12px;line-height:1.45}
+.card.dark li{border-color:rgba(248,240,221,.2)}
+.card li b{text-align:right;white-space:nowrap}
+.card .price{font-size:1.15rem;font-weight:900}
+.card .spacer{flex:1}
+@media(max-width:860px){.cards{grid-template-columns:1fr}}
+
+/* photo band */
+.photo-band{position:relative;padding:0}
+.photo-band img{width:100%;height:clamp(380px,58vw,600px);object-fit:cover}
+.photo-band .overlay{position:absolute;inset:0;background:linear-gradient(90deg,rgba(30,11,38,.86) 0%,rgba(30,11,38,.45) 55%,rgba(30,11,38,.05) 100%);
+  display:flex;align-items:center}
+.photo-band .overlay .wrap{padding:40px 0}
+.photo-band h2{max-width:12ch}
+.photo-band p{max-width:34rem;color:#eee2f2}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,64px);align-items:start}
+.contact-card{background:var(--cream);color:var(--ink);border-radius:var(--radius);padding:32px}
+.contact-card p{color:#46324e}
+.contact-card .row{border-top:1px solid var(--line);padding:16px 0}
+.contact-card .row:first-of-type{border-top:0}
+.contact-card .label{letter-spacing:.18em;text-transform:uppercase;font-size:.72rem;font-weight:800;color:#9a6a00;margin:0 0 6px}
+.contact-card .big{font-size:1.45rem;font-weight:900;margin:0}
+.contact-card .big a{text-decoration:none}
+@media(max-width:860px){.contact-grid{grid-template-columns:1fr}}
+
+/* subpage hero */
+.subhero{padding:clamp(48px,8vw,88px) 0 clamp(40px,6vw,64px);position:relative;overflow:hidden}
+.subhero .lede{color:#e9dcf0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,64px);align-items:center}
+.split img.rounded{width:100%;height:clamp(320px,44vw,500px);object-fit:cover;border-radius:28px}
+@media(max-width:860px){.split{grid-template-columns:1fr}}
+.kanji-sign{width:min(220px,60%);margin-inline:auto;border-radius:14px;border:3px solid var(--plum)}
+
+/* founders */
+.founders{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:38px}
+.founder{background:var(--cream2);border:1px solid var(--line);border-radius:20px;overflow:hidden;text-align:center;padding-bottom:20px}
+.founder img{width:100%;height:210px;object-fit:cover;object-position:top}
+.founder .initial{height:210px;display:grid;place-items:center;background:var(--plum2);color:var(--mustard2);
+  font-family:"Noto Serif JP",serif;font-size:4.2rem;font-weight:900}
+.founder h3{font-size:1.15rem;margin:16px 10px 4px}
+.founder p{margin:0;color:var(--muted);font-weight:700;font-size:.9rem}
+@media(max-width:900px){.founders{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:420px){.founders{grid-template-columns:1fr 1fr;gap:12px}.founder img,.founder .initial{height:150px}}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+.gallery figure{margin:0}
+.gallery img{width:100%;height:280px;object-fit:cover;border-radius:20px}
+.gallery figcaption{padding:12px 4px 0;font-weight:700;font-size:.92rem;color:#46324e}
+@media(max-width:860px){.gallery{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.gallery{grid-template-columns:1fr}.gallery img{height:300px}}
+
+/* glossary */
+.terms{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+.term{background:var(--cream2);border:1px solid var(--line);border-radius:20px;padding:28px}
+.term .jp{font-family:"Noto Serif JP",serif;font-size:2rem;font-weight:900;color:#9a6a00;line-height:1}
+.term h3{font-size:1.5rem;margin:12px 0 8px}
+.term p{margin:0;color:#46324e}
+@media(max-width:900px){.terms{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.terms{grid-template-columns:1fr}}
+
+/* event types */
+.types{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:38px}
+.type{background:var(--plum2);border:1px solid rgba(248,240,221,.16);border-radius:20px;padding:26px}
+.type h3{font-size:1.3rem;color:var(--mustard2);margin-bottom:8px}
+.type p{margin:0;color:#e2d2ea;font-size:.96rem}
+@media(max-width:900px){.types{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.types{grid-template-columns:1fr}}
+
+.cta-band{text-align:center}
+.cta-band h2{max-width:16ch;margin-inline:auto}
+.cta-band p{max-width:36rem;margin:18px auto 28px;color:#e9dcf0}
+
+footer{background:#1e0b26;color:var(--cream);padding:52px 0 40px;border-top:1px solid rgba(248,240,221,.14)}
+.footer-grid{display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap;align-items:flex-start}
+footer .brand{font-weight:900;letter-spacing:.16em}
+footer .tag{color:#cdb8d6;margin:8px 0 0}
+footer nav{display:flex;gap:6px;flex-wrap:wrap}
+footer nav a{padding:12px 12px;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;font-weight:700;border-radius:999px}
+footer nav a:hover{background:rgba(248,240,221,.1)}
+.copy{color:#9d84ab;font-size:.9rem;margin-top:34px}
+:focus-visible{outline:3px solid var(--mustard2);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.announcement{background:var(--mustard);color:var(--plum3);font-weight:800;text-align:center;padding:14px 20px}
+.announcement[hidden]{display:none}
+</style>
 </head>
 <body>
-<p>Redirecting to <a href="https://newarkadult.asapconnected.com/#CourseID=144036">Wadaiko Newark class information</a>.</p>
+
+<header>
+  <div class="wrap header-in">
+    <a class="logo" href="#/" aria-label="Wadaiko Newark home">
+      <span class="logo-mark" aria-hidden="true">和</span>
+      <span class="logo-text">WADAIKO<span>NEWARK</span></span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav class="main" id="mainNav" aria-label="Main">
+      <a href="#/" data-nav="home">Home</a>
+      <a href="#/about" data-nav="about">About</a>
+      <a href="#/events" data-nav="events">Performance</a>
+      <a href="#classes" data-nav="classes">Classes</a>
+      <a href="#/taiko-terms" data-nav="terms">Taiko</a>
+      <a href="#contact" data-nav="contact">Get in touch</a>
+    </nav>
+  </div>
+</header>
+<div class="announcement" id="announcement" hidden></div>
+
+<main>
+<!-- ============ HOME ============ -->
+<div class="page" id="page-home">
+  <section class="hero">
+    <div class="hero-kanji" aria-hidden="true">和太鼓</div>
+    <div class="wrap hero-grid">
+      <div>
+        <h1>Let’s learn <span class="gold">taiko</span></h1>
+        <p class="lede" data-cms="hero_text">Wadaiko Newark is part of the Adult School in the Newark Unified School District since 2002. Our teachers and members, many of them retired educators, welcome students ages 8 to 80+ to learn Japanese taiko in a way that is joyful and accessible.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#contact">Try a free class →</a>
+          <a class="textlink" href="#classes">See classes</a>
+        </div>
+        <p class="hero-note" data-cms="hero_note">No experience necessary.</p>
+        <div class="hero-meta"><span>Newark, California</span></div>
+      </div>
+      <figure class="hero-photo" style="margin:0">
+        <img data-cms-photo="hero_photo" data-cms-alt="hero_photo_alt" src="assets/uploads/01-two-wadaiko-newark-drummers-in-purple-happi-coat.jpg" alt="Two Wadaiko Newark drummers in purple happi coats raising their bachi high over a taiko drum during a 2023 stage performance">
+        <figcaption data-cms="hero_caption">Wadaiko Newark, 2023</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <div class="band" aria-hidden="true">
+    <div class="wrap band-in">&nbsp;</div>
+  </div>
+
+  <section class="cream">
+    <div class="wrap intro-grid">
+      <div>
+        <h2 data-cms="intro_heading">A school and community group</h2>
+        <img class="banner-img" src="assets/uploads/banner.jpg" alt="The original Wadaiko Newark banner: gold and purple panels with a golden dragon emblem between the words Wadaiko and Newark">
+      </div>
+      <div>
+        <p class="lede" data-cms="intro_text_1">Our classes belong to the neighborhood around us. Adults learn on weekday evenings and Saturdays; we arrange youth programs with each school, and they can be part of the Newark Unified curriculum as music.</p>
+        <p data-cms="intro_text_2">A special education class welcomes autistic students with high support needs to learn alongside a parent or guardian. Rhythm can be felt as well as heard, through the drum&rsquo;s sound and vibration, a way into music for students who do not use spoken words. These students are valued members of our group.</p>
+        <a class="textlink" href="#/about">About Wadaiko Newark →</a>
+        <div class="stats">
+          <div class="stat"><b>2002</b><span>Part of Newark Unified since November 2002</span></div>
+          <div class="stat"><b>8–80+</b><span>Ages welcome in class, beginner and advanced</span></div>
+          <div class="stat"><b>Free</b><span>First class, no experience necessary</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cream" id="classes" style="padding-top:0">
+    <div class="wrap">
+      <h2>Classes</h2>
+      <div class="cards">
+        <article class="card dark">
+          <div class="card-body">
+            <h3>Adult classes</h3>
+            <p style="color:#e2d2ea" data-cms="adult_text">Adult Taiko Basics 1 &amp; 2 through Newark Unified Adult Education, meeting weekday evenings and on Saturdays. Many of our teachers are retired educators; beginner and advanced students are welcome.</p>
+            <ul>
+              <li><span data-cms="adult_days">Tuesday to Friday evenings</span><b data-cms="adult_time">7–9 pm</b></li>
+              <li><span data-cms="session_label">10-week session</span><b class="price" data-cms="class_price">$154</b></li>
+              <li><span>First class</span><b>Free to try</b></li>
+            </ul>
+            <div class="spacer"></div>
+            <p style="margin:18px 0 0"><a class="btn" href="#contact">Try a free class →</a></p>
+          </div>
+        </article>
+        <article class="card">
+          <img data-cms-photo="youth_photo" data-cms-alt="youth_photo_alt" src="assets/uploads/02-young-wadaiko-newark-drummers-in-red-and-purple.jpg" alt="Young Wadaiko Newark drummers in red and purple happi coats leaning on a garden bridge with their bachi, Picture Day 2023">
+          <div class="card-body">
+            <h3>Youth classes</h3>
+            <p data-cms="youth_text">Classes for minors, age 8 and up, run on Saturdays. We can also arrange programs for Newark Unified students with a school as part of its curriculum in music.</p>
+            <ul>
+              <li><span>Saturday Beginners</span><b data-cms="youth_beginners_time">1–3 pm</b></li>
+              <li><span>Saturday Basics 1 &amp; 2</span><b data-cms="youth_basics_time">3–5 pm</b></li>
+              <li><span>Contact Sue or Terry for details</span><b data-cms="contact_phone">(510) 791-0901</b></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="photo-band">
+    <img data-cms-photo="performance_photo" data-cms-alt="performance_photo_alt" src="assets/uploads/03-wadaiko-newark-drummers-in-purple-happi-coats-st.jpg" alt="Wadaiko Newark drummers in purple happi coats striking a pose with bachi raised behind their taiko drums on an outdoor stage, 2023">
+    <div class="overlay">
+      <div class="wrap">
+        <h2>Performances in our community</h2>
+        <p data-cms="performance_band_text">We perform mainly at local gatherings in Newark, Union City, and Fremont, and also in Hayward and San Leandro: cultural events, church fairs, and community center openings. We are often invited to open, to help gather everyone at the start.</p>
+        <a class="btn" href="#/events">About performances →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <h2>Get in touch</h2>
+        <p class="lede" style="color:#e9dcf0" data-cms="contact_intro">For classes, school and special education programs, or a performance, please contact Sue or Terry Eustice.</p>
+        <p style="margin-top:28px"><a class="btn" href="tel:+15107910901">Call <span data-cms="contact_phone">(510) 791-0901</span> →</a></p>
+      </div>
+      <div class="contact-card">
+        <div class="row">
+          <p class="label">Call <span data-cms="contact_name">Sue or Terry Eustice</span></p>
+          <p class="big"><a href="tel:+15107910901" data-cms="contact_phone" data-cms-tel="1">(510) 791-0901</a></p>
+        </div>
+        <div class="row">
+          <p class="label">Find us</p>
+          <p class="big" style="font-size:1.2rem;line-height:1.4"><span data-cms="contact_address_line1">35777 Cedar Blvd., Room 25</span><br><span data-cms="contact_address_line2">Newark, California 94560</span></p>
+          <p style="margin:10px 0 0"><a class="textlink" href="https://www.google.com/maps/search/?api=1&amp;query=35777+Cedar+Blvd+Room+25+Newark+CA+94560" target="_blank" rel="noopener">Get directions →</a></p>
+        </div>
+        <div class="row">
+          <p class="label">Class times</p>
+          <p style="margin:0" data-cms="class_times_summary">Adults: Tuesday to Friday, 7–9 pm, and Saturdays<br>Youth (age 8 and up): Saturdays, 1–3 pm &amp; 3–5 pm</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ============ ABOUT ============ -->
+<div class="page" id="page-about">
+  <section class="subhero">
+    <div class="hero-kanji" aria-hidden="true">和</div>
+    <div class="wrap">
+      <h1>About</h1>
+      <p class="lede" data-cms="about_lede">Wadaiko Newark is part of the Adult School in the Newark Unified School District, established in November 2002. We are a school and community group: many of our members and teachers are retired teachers and other educators, and our students range from age 8 to 80+.</p>
+    </div>
+  </section>
+
+  <section class="cream">
+    <div class="wrap split">
+      <div>
+        <h2>Part of Newark Unified</h2>
+        <p class="lede" data-cms="about_text_1">Because we are part of the school district, our classes belong to the life of the community around us.</p>
+        <p data-cms="about_text_2">Adult classes meet on weekday evenings and Saturdays through Newark Unified Adult Education. We arrange youth programs for each school, and they can be part of the Newark Unified curriculum as a music program; the group also works with the district&rsquo;s after-school program and Castro Valley Unified&rsquo;s summer school program.</p>
+        <p data-cms="about_text_3">A special education class welcomes autistic students with high support needs, who attend with a parent or guardian and learn taiko together. Rhythm and musicality come through sound and vibration alike, which can be a welcome way into music for non-verbal students. These students are dear to our core players and valued members of the group. Students of all walks of life are welcome in beginner and advanced classes.</p>
+      </div>
+      <img class="rounded" data-cms-photo="about_photo" data-cms-alt="about_photo_alt" src="assets/uploads/13-the-whole-wadaiko-newark-group-gathered-on-a-gar.jpg" alt="The full Wadaiko Newark group, adults and youth in purple, gathered on a garden bridge on Picture Day 2023">
+    </div>
+  </section>
+
+  <section class="cream" style="padding-top:0">
+    <div class="wrap split">
+      <div>
+        <img class="kanji-sign" src="assets/uploads/kanji-sign.jpg" alt="Wadaiko Newark's vertical black sign with red kanji characters reading wadaiko">
+      </div>
+      <div>
+        <h2>Since 2002</h2>
+        <p data-cms="history_text">We learn from a tradition much older than our group, and from the teachers and elders who carry it to us. What began in November 2002 within the Newark Unified School District continues today as adult and youth classes and performances at local gatherings.</p>
+        <p>New students are welcome, and the first class is free.</p>
+        <a class="textlink" href="#classes">See class times →</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="cream" style="padding-top:0">
+    <div class="wrap">
+      <h2>Our founders</h2>
+      <p class="lede" style="margin-top:16px">We are grateful to the founders who began this group and taught those who followed.</p>
+      <div class="founders">
+        <article class="founder">
+          <img src="assets/uploads/04-founder-sue-eustice-speaking-into-a-microphone-a.jpg" alt="Founder Sue Eustice speaking into a microphone at a Wadaiko Newark performance">
+          <h3>Sue Eustice</h3><p>Founder</p>
+        </article>
+        <article class="founder">
+          <img src="assets/uploads/05-founder-terry-eustice-in-a-purple-wadaiko-newark.jpg" alt="Founder Terry Eustice in a purple Wadaiko Newark shirt outdoors">
+          <h3>Terry Eustice</h3><p>Founder</p>
+        </article>
+        <article class="founder">
+          <img src="assets/uploads/06-founder-bonnie-worthington-in-a-purple-happi-coa.jpg" alt="Founder Bonnie Worthington in a purple happi coat playing taiko drums">
+          <h3>Bonnie Worthington</h3><p>Founder</p>
+        </article>
+        <article class="founder">
+          <img src="assets/uploads/07-memorial-card-reading-in-loving-memory-of-brian.jpg" alt="Memorial card reading In loving memory of Brian Chu, with his portrait beside cherry blossoms and a taiko drum">
+          <h3>Brian Chu</h3><p>Founder · In loving memory</p>
+        </article>
+        <article class="founder">
+          <img src="assets/uploads/08-memorial-card-reading-in-loving-memory-of-joanie.jpg" alt="Memorial card reading In loving memory of Joanie Wong, with her portrait beside cherry blossoms and a taiko drum">
+          <h3>Joan Wong</h3><p>Founder · In loving memory</p>
+        </article>
+        <article class="founder">
+          <div class="initial" aria-hidden="true">和</div>
+          <h3>Alexis Beverly</h3><p>Founder</p>
+        </article>
+        <article class="founder">
+          <div class="initial" aria-hidden="true">和</div>
+          <h3>Greg Clark</h3><p>Founder</p>
+        </article>
+        <article class="founder">
+          <div class="initial" aria-hidden="true">和</div>
+          <h3>Marie Payne</h3><p>Founder</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cream" style="padding-top:0">
+    <div class="wrap">
+      <h2>Members, Picture Day 2023</h2>
+      <div class="gallery">
+        <figure>
+          <img src="assets/uploads/09-adult-members-in-happi-coats-with-bachi-by-the-w.jpg" alt="Adult members in happi coats with bachi by the water, Picture Day 2023">
+          <figcaption>Picture Day 2023: adult members</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/uploads/02-young-wadaiko-newark-drummers-in-red-and-purple.jpg" alt="Youth drummers in red and purple happi coats on a garden bridge, Picture Day 2023">
+          <figcaption>Picture Day 2023: youth drummers</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/uploads/11-youth-and-adult-wadaiko-newark-drummers-in-purpl.jpg" alt="Youth and adult Wadaiko Newark drummers in purple happi coats holding bachi on a garden bridge, Picture Day 2023">
+          <figcaption>Picture Day 2023: Saturday drummers</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/uploads/12-seven-wadaiko-newark-members-in-patterned-happi.jpg" alt="Seven Wadaiko Newark members in patterned happi coats holding bachi and smiling outdoors, Picture Day 2023">
+          <figcaption>Picture Day 2023: members</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/uploads/13-the-whole-wadaiko-newark-group-gathered-on-a-gar.jpg" alt="The whole Wadaiko Newark group gathered on a garden bridge, Picture Day 2023">
+          <figcaption>Picture Day 2023: the whole group</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/uploads/14-the-wadaiko-newark-performance-sign-and-drums-se.jpg" alt="The Wadaiko Newark performance sign and drums set up outdoors">
+          <figcaption>Ready to perform</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <h2>Visit a class</h2>
+      <p>No experience necessary, and your first class is free. Adults meet Tuesday to Friday evenings and Saturdays; youth classes are on Saturdays.</p>
+      <a class="btn" href="#contact">Try a free class →</a>
+    </div>
+  </section>
+</div>
+
+<!-- ============ EVENTS ============ -->
+<div class="page" id="page-events">
+  <section class="subhero">
+    <div class="hero-kanji" aria-hidden="true">祭</div>
+    <div class="wrap">
+      <h1>Performance</h1>
+      <p class="lede" data-cms="performance_lede">We perform mainly at local community gatherings in the Tri-City area (Newark, Union City, and Fremont) and also in Hayward and San Leandro. We are often invited to open an event, to help gather the crowd and begin the celebration.</p>
+      <div class="hero-cta">
+        <a class="btn" href="tel:+15107910901">Ask about a performance →</a>
+      </div>
+      <p class="hero-note">Please contact <span data-cms="contact_name">Sue or Terry Eustice</span>: <span data-cms="contact_phone">(510) 791-0901</span>.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap">
+      <div class="types">
+        <article class="type"><h3>Cultural events</h3><p>International and cultural celebrations in the Tri-City area and nearby.</p></article>
+        <article class="type"><h3>Church fairs</h3><p>Local fairs and gatherings where neighbors come together.</p></article>
+        <article class="type"><h3>Community openings</h3><p>Community center grand openings and similar occasions, often as the opening performance.</p></article>
+        <article class="type"><h3>Schools</h3><p>School events and programs, as part of our place in the district.</p></article>
+      </div>
+      <p style="max-width:44rem;margin-top:34px;color:#e2d2ea" data-cms="performance_gratitude">We are grateful for long relationships in this community, including with the teachers&rsquo; union and local civic leaders, and for the invitations that let us take part in neighborhood gatherings year after year.</p>
+    </div>
+  </section>
+
+  <section class="cream">
+    <div class="wrap">
+      <h2>Performances and Picture Day, 2023</h2>
+      <div class="gallery" id="eventsGallery">
+        <figure>
+          <img src="assets/uploads/03-wadaiko-newark-drummers-in-purple-happi-coats-st.jpg" alt="Drummers in purple happi coats with bachi raised behind taiko drums on an outdoor stage decorated with gold and white balloons, 2023">
+          <figcaption>2023 performance: on stage</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/uploads/01-two-wadaiko-newark-drummers-in-purple-happi-coat.jpg" alt="Two drummers in purple raising their bachi high over a taiko drum, 2023">
+          <figcaption>2023 performance</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/uploads/17-wadaiko-newark-members-in-purple-happi-coats-pos.jpg" alt="Wadaiko Newark members in purple happi coats posing with their taiko drums outside a school entertainment area, 2023">
+          <figcaption>2023 performance: at school</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/uploads/18-wadaiko-newark-members-in-purple-happi-coats-gat.jpg" alt="Wadaiko Newark members in purple happi coats gathered with drums in an outdoor courtyard, 2023">
+          <figcaption>2023 performance: courtyard</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/uploads/19-a-wadaiko-newark-member-in-purple-smiling-and-fl.jpg" alt="A Wadaiko Newark member in purple smiling and flashing a peace sign at a 2023 performance">
+          <figcaption>2023 performance: between songs</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/uploads/20-rows-of-taiko-drums-lined-up-indoors-ready-for-c.jpg" alt="Rows of taiko drums lined up indoors, ready for class">
+          <figcaption>The drum room, ready for class</figcaption>
+        </figure>
+      </div>
+      <p style="margin-top:30px"><a class="textlink" href="https://sites.google.com/view/wadaikonewark/events" target="_blank" rel="noopener">See the 2023 performances photo archive →</a></p>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <h2>Ask about a performance</h2>
+      <p>Please call Sue or Terry Eustice to talk about your event, its date, and the space available.</p>
+      <a class="btn" href="tel:+15107910901">Call <span data-cms="contact_phone">(510) 791-0901</span> →</a>
+    </div>
+  </section>
+</div>
+
+<!-- ============ GLOSSARY ============ -->
+<div class="page" id="page-terms">
+  <section class="subhero">
+    <div class="hero-kanji" aria-hidden="true">太鼓</div>
+    <div class="wrap">
+      <h1>Taiko</h1>
+      <p class="lede" data-cms="taiko_lede">A few terms you hear in class and at performances, as a starting point for learning the language of taiko.</p>
+    </div>
+  </section>
+
+  <section class="cream">
+    <div class="wrap">
+      <div class="terms">
+        <article class="term"><div class="jp">太鼓</div><h3>Taiko</h3><p>Japanese drumming and the drum itself. In Japanese, <em>taiko</em> simply means “drum,” while the art form is also called <em>wadaiko</em>, “Japanese drum.”</p></article>
+        <article class="term"><div class="jp">撥</div><h3>Bachi</h3><p>The wooden drumsticks drummers use to strike the taiko. Holding bachi well, relaxed but firm, is one of the first things new drummers learn.</p></article>
+        <article class="term"><div class="jp">大太鼓</div><h3>Odaiko</h3><p>The large drum, which players strike with big, full-body movements. Its deep boom is the heartbeat you feel in your chest.</p></article>
+        <article class="term"><div class="jp">締太鼓</div><h3>Shime-daiko</h3><p>A small, high-pitched drum with tight rope lacing. It often keeps the driving rhythm that other drums play against.</p></article>
+        <article class="term"><div class="jp">気合</div><h3>Kiai</h3><p>The spirited shout drummers call out while playing: part focus, part energy, part encouragement for the whole group.</p></article>
+        <article class="term"><div class="jp">祭</div><h3>Matsuri</h3><p>A festival. For generations, taiko is the sound of matsuri in Japan and calls the community together to celebrate.</p></article>
+      </div>
+      <p style="margin-top:34px"><a class="textlink" href="https://sites.google.com/view/wadaikonewark/taiko-terms" target="_blank" rel="noopener">Read the full Taiko Glossary document →</a></p>
+    </div>
+  </section>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <h2>Visit a class</h2>
+      <p>Your first class is free, and no experience is necessary.</p>
+      <a class="btn" href="#contact">Try a free class →</a>
+    </div>
+  </section>
+</div>
+
+<!-- ============ OUT & ABOUT ============ -->
+<div class="page" id="page-out">
+  <section class="subhero">
+    <div class="hero-kanji" aria-hidden="true">和太鼓</div>
+    <div class="wrap">
+      <h1>Come say hello.</h1>
+      <p class="lede" data-cms="out_lede">Wadaiko Newark is part of the Adult School in the Newark Unified School District. Please contact Sue or Terry Eustice about classes, school and special education programs, or performances.</p>
+    </div>
+  </section>
+
+  <section style="padding-top:0">
+    <div class="wrap contact-grid">
+      <figure style="margin:0">
+        <img src="assets/uploads/14-the-wadaiko-newark-performance-sign-and-drums-se.jpg" alt="Wadaiko Newark's performance sign with red kanji and drums set up outdoors" style="width:100%;height:clamp(320px,44vw,500px);object-fit:cover;border-radius:28px">
+      </figure>
+      <div class="contact-card">
+        <div class="row">
+          <p class="label">Call <span data-cms="contact_name">Sue or Terry Eustice</span></p>
+          <p class="big"><a href="tel:+15107910901" data-cms="contact_phone" data-cms-tel="1">(510) 791-0901</a></p>
+        </div>
+        <div class="row">
+          <p class="label">Visit</p>
+          <p class="big" style="font-size:1.2rem;line-height:1.4"><span data-cms="contact_address_line1">35777 Cedar Blvd., Room 25</span><br><span data-cms="contact_address_line2">Newark, California 94560</span></p>
+          <p style="margin:10px 0 0"><a class="textlink" href="https://www.google.com/maps/search/?api=1&amp;query=35777+Cedar+Blvd+Room+25+Newark+CA+94560" target="_blank" rel="noopener">Get directions →</a></p>
+        </div>
+        <div class="row">
+          <p class="label">When we drum</p>
+          <p style="margin:0">Adults (Basics 1 &amp; 2): Tuesday to Friday, 7–9 pm, and Saturdays<br>Youth age 8 and up: Saturdays, Beginners 1–3 pm, Basics 1 &amp; 2 3–5 pm<br>10 weeks for $154. First class free.</p>
+        </div>
+        <p style="margin:8px 0 0"><a class="btn dark" href="#/events">Ask about a performance →</a></p>
+      </div>
+    </div>
+  </section>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <div class="brand">WADAIKO NEWARK</div>
+        <p class="tag">Part of the Adult School in the Newark Unified School District, since 2002.</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#/">Home</a>
+        <a href="#/about">About</a>
+        <a href="#/events">Performance</a>
+        <a href="#classes">Classes</a>
+        <a href="#/taiko-terms">Taiko</a>
+        <a href="#/out-and-about">Out &amp; about</a>
+        <a href="#contact">Get in touch</a>
+      </nav>
+    </div>
+    <p class="copy">© 2026 Wadaiko Newark · <span data-cms="contact_address_line1">35777 Cedar Blvd., Room 25</span>, <span data-cms="contact_address_line2">Newark, California 94560</span> · <span data-cms="contact_phone">(510) 791-0901</span></p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var routes = {
+    '': 'home', '/': 'home',
+    '/about': 'about',
+    '/events': 'events',
+    '/taiko-terms': 'terms',
+    '/out-and-about': 'out'
+  };
+  var titles = {
+    home: 'Wadaiko Newark: Japanese Taiko Drumming in Newark, California',
+    about: 'About | Wadaiko Newark',
+    events: 'Performance | Wadaiko Newark',
+    terms: 'Taiko | Wadaiko Newark',
+    out: 'Out & About | Wadaiko Newark'
+  };
+  var menuBtn = document.getElementById('menuBtn');
+  var nav = document.getElementById('mainNav');
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var currentPage = 'home';
+  var lockedKey = null;
+  var lockTimer = null;
+
+  function setActive(key){
+    navLinks.forEach(function(a){
+      var on = a.getAttribute('data-nav') === key;
+      a.classList.toggle('active', on);
+      if (on) { a.setAttribute('aria-current', 'page'); }
+      else { a.removeAttribute('aria-current'); }
+    });
+  }
+
+  menuBtn.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    var link = e.target.closest ? e.target.closest('a') : null;
+    if (link) {
+      // Highlight updates immediately on click, before scrolling settles.
+      setActive(link.getAttribute('data-nav'));
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // Scrollspy for the home page: Home at the top, Classes once the
+  // Classes section reaches the probe line, Get in touch once the
+  // contact section does.
+  function scrollspy(){
+    if (currentPage !== 'home') return;
+    if (lockedKey) { setActive(lockedKey); return; }
+    var probe = window.innerHeight * 0.4;
+    var classes = document.getElementById('classes');
+    var contact = document.getElementById('contact');
+    var key = 'home';
+    if (classes && classes.getBoundingClientRect().top <= probe) key = 'classes';
+    if (contact && contact.getBoundingClientRect().top <= probe) key = 'contact';
+    setActive(key);
+  }
+  var ticking = false;
+  function onScroll(){
+    if (!ticking) {
+      ticking = true;
+      requestAnimationFrame(function(){ ticking = false; scrollspy(); });
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  window.addEventListener('resize', onScroll);
+
+  function show(page, anchor){
+    currentPage = page;
+    document.querySelectorAll('.page').forEach(function(el){
+      el.classList.toggle('active', el.id === 'page-' + page);
+    });
+    document.title = titles[page] || titles.home;
+    if (anchor) {
+      var target = document.getElementById(anchor);
+      if (target) {
+        // Hold the clicked section highlighted while the smooth
+        // scroll travels, so intermediate sections do not steal it.
+        lockedKey = anchor;
+        setActive(anchor);
+        clearTimeout(lockTimer);
+        lockTimer = setTimeout(function(){ lockedKey = null; scrollspy(); }, 1600);
+        requestAnimationFrame(function(){ target.scrollIntoView({behavior:'smooth', block:'start'}); });
+        return;
+      }
+    }
+    lockedKey = null;
+    clearTimeout(lockTimer);
+    setActive(page);
+    window.scrollTo({top:0, left:0, behavior:'instant'});
+    scrollspy();
+  }
+
+  function route(){
+    var hash = window.location.hash.replace(/^#/, '');
+    if (hash === 'classes' || hash === 'contact') { show('home', hash); return; }
+    var page = routes[hash];
+    if (page) { show(page, null); return; }
+    show('home', null);
+  }
+  window.addEventListener('hashchange', route);
+  route();
+})();
+</script>
+
+<script>
+// Editable content lives in content/site.json (edited with Pages CMS).
+// The text already in this page is the fallback if the file cannot load.
+(function(){
+  fetch('content/site.json', {cache:'no-cache'})
+    .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(c){
+      var ann = document.getElementById('announcement');
+      if (ann && c.announcement && c.announcement.trim()) {
+        ann.textContent = c.announcement;
+        ann.hidden = false;
+      }
+      document.querySelectorAll('[data-cms]').forEach(function(el){
+        var key = el.getAttribute('data-cms');
+        if (c[key] == null || c[key] === '') return;
+        if (key === 'class_times_summary') {
+          el.innerHTML = '';
+          String(c[key]).split('\n').forEach(function(line, i){
+            if (i) el.appendChild(document.createElement('br'));
+            el.appendChild(document.createTextNode(line));
+          });
+        } else {
+          el.textContent = c[key];
+        }
+        if (el.hasAttribute('data-cms-tel')) {
+          el.href = 'tel:+1' + String(c[key]).replace(/\D/g,'').replace(/^1/,'');
+        }
+      });
+      document.querySelectorAll('[data-cms-photo]').forEach(function(img){
+        var key = img.getAttribute('data-cms-photo');
+        if (c[key]) img.src = String(c[key]).replace(/^\//,'');
+        var altKey = img.getAttribute('data-cms-alt');
+        if (altKey && c[altKey]) img.alt = c[altKey];
+      });
+    })
+    .catch(function(){ /* keep fallback text */ });
+})();
+</script>
 </body>
 </html>
