@@ -23,6 +23,13 @@ To announce a cancellation or a special event, type it in the
 website. When the announcement is over, clear the box so it is empty, and
 Save again.
 
+## Performance dates and class price
+
+When a performance is confirmed, type the date and place in the
+**Upcoming performances words** box, replacing the sentence that is
+there. For a new term, update **Class price** (keep the dollar sign,
+like $169), **Session length label**, and the class days and times.
+
 ## Photos
 
 Click a photo box, choose **Upload**, and pick a photo from your computer
