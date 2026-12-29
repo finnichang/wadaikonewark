@@ -1,0 +1,156 @@
+# Pages CMS configuration for the Wadaiko Newark website.
+# Leaders edit words and photos here. Design, colors, and layout are not
+# exposed, so they cannot be changed by accident.
+media:
+  input: assets/uploads
+  output: /assets/uploads
+content:
+  - name: site
+    label: Website words and photos
+    type: file
+    path: content/site.json
+    fields:
+      - name: announcement
+        label: Announcement (leave blank for none)
+        description: Shows in a yellow bar at the top of the website. Use for cancellations or special events, then clear it when done.
+        type: text
+      - name: hero_text
+        label: Home page opening words
+        type: text
+        required: true
+      - name: hero_caption
+        label: Home page main photo caption
+        type: string
+      - name: hero_photo
+        label: Home page main photo
+        type: image
+        required: true
+      - name: hero_photo_alt
+        label: Home page main photo description (for screen readers)
+        type: string
+        required: true
+      - name: about_intro
+        label: About Us opening words
+        type: text
+        required: true
+      - name: about_story_1
+        label: About, our story first paragraph
+        type: text
+        required: true
+      - name: about_story_2
+        label: About, our story second paragraph
+        type: text
+        required: true
+      - name: special_ed_text
+        label: About, special education paragraph
+        type: text
+        required: true
+      - name: adult_text
+        label: Adult classes description
+        type: text
+        required: true
+      - name: adult_days
+        label: Adult class days
+        type: string
+        required: true
+      - name: adult_time
+        label: Adult class time
+        type: string
+        required: true
+      - name: session_label
+        label: Session length label
+        description: "For example: 12-week session"
+        type: string
+        required: true
+      - name: class_price
+        label: Class price
+        description: "Include the dollar sign, for example $169"
+        type: string
+        required: true
+      - name: adult_photo
+        label: Adult classes photo
+        type: image
+        required: true
+      - name: adult_photo_alt
+        label: Adult classes photo description (for screen readers)
+        type: string
+        required: true
+      - name: youth_text
+        label: Youth classes description
+        type: text
+        required: true
+      - name: youth_beginners_time
+        label: Saturday Beginners time
+        type: string
+        required: true
+      - name: youth_basics_time
+        label: Saturday Basics 1 and 2 time
+        type: string
+        required: true
+      - name: youth_photo
+        label: Youth classes photo
+        type: image
+        required: true
+      - name: youth_photo_alt
+        label: Youth classes photo description (for screen readers)
+        type: string
+        required: true
+      - name: upcoming_text
+        label: Upcoming performances words
+        description: Replace with real dates when they are confirmed.
+        type: text
+        required: true
+      - name: past_text
+        label: Past performances words
+        type: text
+        required: true
+      - name: booking_text
+        label: Booking words
+        description: Include how many weeks ahead people should book.
+        type: text
+        required: true
+      - name: performance_photo
+        label: Performances background photo
+        type: image
+        required: true
+      - name: performance_photo_alt
+        label: Performances photo description (for screen readers)
+        type: string
+        required: true
+      - name: contact_intro
+        label: Get in touch opening words
+        type: text
+        required: true
+      - name: contact_name
+        label: Contact name
+        type: string
+        required: true
+      - name: contact_phone
+        label: Contact phone
+        type: string
+        required: true
+      - name: contact_address_line1
+        label: Address, first line
+        type: string
+        required: true
+      - name: contact_address_line2
+        label: Address, second line
+        type: string
+        required: true
+      - name: class_times_summary
+        label: Class times in the contact box
+        description: One short line at a time. Press Enter for a new line.
+        type: text
+        required: true
+      - name: contact_photo
+        label: Get in touch photo
+        type: image
+        required: true
+      - name: contact_photo_alt
+        label: Get in touch photo description (for screen readers)
+        type: string
+        required: true
+      - name: taiko_intro
+        label: Taiko page opening words
+        type: text
+        required: true
