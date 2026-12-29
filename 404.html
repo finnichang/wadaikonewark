@@ -493,8 +493,8 @@ footer nav a:hover,footer nav a:focus-visible{color:inherit;text-decoration:unde
               <h3>Our story</h3>
               <p data-cms="about_story_1">Wadaiko Newark, located in California,  San Francisco East Bay area.  The group was established in November 2002 as part of the Newark Unified School District.  Wadaiko Newark serves the Alameda County community and other communities in the San Francisco Bay area.</p>
               <p data-cms="about_story_2">Adult taiko classes are offered through the Newark Unified School District Adult Education program.  Wadaiko also offers children’s classes on Saturdays.  They also work with Newark Unified School District's after school program, Castro Valley Unified School District's summer school program, and special needs programs in the SF Bay Area.</p>
-              <h4 class="sub">Special education</h4>
-              <p data-cms="special_ed_text">A special education class welcomes autistic students with high support needs, who attend with a parent or guardian and learn taiko together. Rhythm and musicality come through sound and vibration alike, which can be a welcome way into music for non-verbal students. These students are dear to our core players and valued members of the group.</p>
+              <h4 class="sub" id="specialEdHeading" hidden>Special education</h4>
+              <p data-cms="special_ed_text" hidden></p>
             </div>
             <figure class="story-photo">
               <img src="assets/uploads/13-the-whole-wadaiko-newark-group-gathered-on-a-gar.jpg" alt="The full Wadaiko Newark group, adults and youth in purple, gathered on a garden bridge on Picture Day 2023">
@@ -866,6 +866,11 @@ footer nav a:hover,footer nav a:focus-visible{color:inherit;text-decoration:unde
       document.querySelectorAll('[data-cms]').forEach(function(el){
         var key = el.getAttribute('data-cms');
         if (c[key] == null || c[key] === '') return;
+        if (key === 'special_ed_text' && String(c[key]).trim()) {
+          el.hidden = false;
+          var seh = document.getElementById('specialEdHeading');
+          if (seh) seh.hidden = false;
+        }
         if (key === 'class_times_summary') {
           el.innerHTML = '';
           String(c[key]).split('\n').forEach(function(line, i){

@@ -42,9 +42,9 @@ content:
         type: text
         required: true
       - name: special_ed_text
-        label: About, special education paragraph
+        label: About, special education paragraph (leave blank to hide)
+        description: Leave blank to hide this section on the website. Add text here to show it again under About.
         type: text
-        required: true
       - name: adult_text
         label: Adult classes description
         type: text
